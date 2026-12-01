@@ -13,7 +13,7 @@ bio: |
 
   - **AISI:** AI safety evaluation in the Japanese linguistic and cultural context, particularly misinformation robustness and hallucination evaluation.
   - **NII:** Multilingual and multicultural AI safety evaluation, including automated synthesis of culturally sensitive safety benchmarks.
-  - **UEC:** Activation-based methods for on-the-fly hallucination detection in large language models (LLMs).
+  - **UEC:** Activation-based methods for on-the-fly hallucination detection in large language models.
 
 
 links:
