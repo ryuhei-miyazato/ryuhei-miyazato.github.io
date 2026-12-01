@@ -13,7 +13,7 @@ bio: |
 
   - **Japan AISI:** AI safety evaluation in the Japanese linguistic and cultural context, particularly misinformation robustness and hallucination evaluation.
   - **NII:** Multilingual and multicultural AI safety evaluation, including automated synthesis of culturally sensitive safety benchmarks.
-  - **UEC:** Activation-based on-the-fly hallucination detection in large language models.
+  - **UEC ([Hara Lab](https://sites.google.com/gl.cc.uec.ac.jp/hara-lab)):** Activation-based on-the-fly hallucination detection in large language models.
 
   I also serve as an organizing member of [JAI-Trust](https://jai-trust.org/), a Japanese initiative dedicated to developing safety and security benchmarks for generative AI. As part of its Misinformation and Disinformation Working Group and Agent Security Working Group, I actively contribute to the development of AI safety benchmarks tailored to the Japanese language and cultural context.
 
