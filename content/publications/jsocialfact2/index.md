@@ -36,11 +36,6 @@ abstract: Questions posed to chatbots do not always rest on accurate information
 featured: false
 
 # Custom links
-links:
-  - type: pdf
-    url: https://arxiv.org/pdf/2604.02784
-  - type: code
-    url: https://github.com/ryuhei-miyazato/ensemhaldet
 
 ---
 

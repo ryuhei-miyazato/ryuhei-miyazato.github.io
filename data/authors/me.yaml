@@ -7,11 +7,10 @@ name:
   family: Miyazato
 
 bio: >
- I am currently a researcher at the Japan AI Safety Institute and the University of Electro-Communications under Satoshi Hara.
- I received my Master’s degree from the same university under the supervision of Kei Harada.<br>
- My research interests lie in evaluation and alignment for trustworthy AI and AI Safety. 
- At Japan AISI, I evaluate Japanese LLMs, with a particular focus on robustness to misinformation and disinformation, as well as hallucination generation.
- At UEC, I work on robust hallucination detection using model-internal representations, with the goal of improving methods for detecting model misalignment.
+I am a researcher at the Japan AI Safety Institute (AISI), the National Institute of Informatics (NII), and the University of Electro-Communications (UEC). My research interests lie in AI safety evaluation and alignment, with a particular focus on the following areas:
+- AISI: AI safety evaluation in the Japanese language and cultural context, particularly focusing on misinformation robustness and hallucination.
+- NII: Multilingual and multicultural AI safety evaluation, including automated benchmark synthesis for culturally sensitive safety evaluation.
+- UEC: Activation-based approaches to on-the-fly hallucination detection in large language models and vision-language models.
 
 links:
   - icon: at-symbol
@@ -50,7 +49,13 @@ experience:
     company_name: Japan AI Safety Institute
     location: Tokyo, Japan
     date_start: 2026-05
-    description: Detection and benchmarking of misinformation and disinformation
+    description: AI Safety Evaluation in Japanese Lauguage and Context
+
+  - position: Visiting Researcher
+    company_name: NII
+    location: Tokyo, Japan
+    date_start: 2026-11
+    description: Multilingual/Multicultural AI Safety Evaluation
 
   - position: Research Associate
     company_name: The University of Electro-Communications
