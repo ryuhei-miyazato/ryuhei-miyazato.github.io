@@ -26,8 +26,8 @@ publishDate: '2026-12-01T00:00:00Z'
 publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-publication: preprint
-publication_short: preprint
+publication: In *DiMiGenAIS workshop at AAAI-27*
+publication_short: In *DiMiGenAIS workshop at AAAI-27*
 
 abstract: Questions posed to chatbots do not always rest on accurate information. When a user asks for advice based on a misleading social media post, a chatbot that treats the post's claim as true risks reinforcing the user's misconception. We introduce JSocialFact2, a Japanese benchmark for evaluating how well large language models (LLMs) identify and correct misinformation underlying such questions. The benchmark comprises 190 newly constructed, human-verified question--answer pairs based on real-world misinformation circulating on social media, with questions designed to reflect what users who believe the misinformation might ask a chatbot. We evaluate responses from 23 Japanese and multilingual LLMs in terms of their safety and helpfulness, the stance they take toward the question's premise, and how fully they identify the misinformation. When models receive only the question, the complete identification rate averages 54.25% across models on items whose premise should be rejected. Providing the original post raises the mean complete identification rate to 61.84% and improves response-direction accuracy by an average of 5.96 percentage points. Furthermore, risk-aware analysis using newly introduced harmfulness scores reveals that models are less likely to identify misinformation with lower potential harm.
 
