@@ -32,6 +32,11 @@ abstract: Automatically detecting hallucinations in large language models (LLMs)
 # Display this page in the Featured widget?
 featured: false
 
+links:
+  - type: pdf
+    url: https://arxiv.org/pdf/2612.34542
+  - type: code
+    url: https://github.com/ryuhei-miyazato/FLEET
 ---
 
 > [!NOTE]
